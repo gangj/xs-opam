@@ -121,5 +121,5 @@ depexts: [
   ["hwdata" "xxhash-dev" "xxhash"] {os-distribution = "alpine"}
 ]
 url {
-  src: "https://github.com/xapi-project/xen-api/archive/master.tar.gz"
+  src: "https://github.com/gangj/xen-api/archive/private/gangj/CP-308857.tar.gz"
 }
